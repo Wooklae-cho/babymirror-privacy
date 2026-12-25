@@ -30,6 +30,6 @@
 
 **5. 문의**
 
-이메일: jodnrfo1@gmail.com
+이메일: babymirror@seednoteapp.com
 
 시행일: 2026년 12월 13일 (변경 전: 2026년 9월 18일)
